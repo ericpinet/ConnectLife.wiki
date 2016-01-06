@@ -1,4 +1,3 @@
-## IDE Setup
 
 ### Install plugin and prerequisites ###
 
