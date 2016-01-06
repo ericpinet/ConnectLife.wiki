@@ -1,3 +1,3 @@
 Welcome to the connectlife wiki!
 
-1. [Setup IDE](Setup IDE)
+1. [IDE Setup](IDE Setup)
