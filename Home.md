@@ -11,6 +11,7 @@ Connectlife is a home automation system in java.
 
 1. [Developpement Environment Setup](Developpement Environment Setup)
 2. [Raspberry PI](Raspberry PI)
+3. [Coreserver](Coreserver)
 
 ## Requirements
 
