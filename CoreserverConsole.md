@@ -60,7 +60,7 @@ Sample of return
 ConnectLife - CoreServer 1.0.0.0
 ```
 
-## output configs ##
+## output all config ##
 Return configurations of the system.
 
 ``` bash
