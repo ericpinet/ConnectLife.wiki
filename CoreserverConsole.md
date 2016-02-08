@@ -64,7 +64,7 @@ ConnectLife - CoreServer 1.0.0.0
 Return configurations of the system.
 
 ``` bash
-output configs
+output all config
 ```
 
 Sample of return 
