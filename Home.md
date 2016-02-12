@@ -4,8 +4,8 @@ Connectlife
 Connectlife is a home automation system in java. 
 
 - **Coreserver**: Main system server install on device without screen.
-- **Simulator**: Simulator of the home device (Helpful for tests).
 - **Clapi**: Client/Server protocol for the Connectlife system.
+- **Simulator**: Simulator of the home device (Helpful for tests).
 
 ## Documentation
 
