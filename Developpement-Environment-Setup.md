@@ -64,4 +64,4 @@ This project is automaticaly build with Travis CI and the code coverage is manag
 	* Compilation
     * Tests Execution
     * Javadoc (generation/publishing)
-* Coveralls : [https://coveralls.io/github/ericpinet/ConnectLife](https://coveralls.io/github/ericpinet/ConnectLife)
+* Codecov : [https://codecov.io/github/ericpinet/ConnectLife](https://codecov.io/github/ericpinet/ConnectLife)
