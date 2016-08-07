@@ -65,3 +65,19 @@ This project is automaticaly build with Travis CI and the code coverage is manag
     * Tests Execution
     * Javadoc (generation/publishing)
 * Codecov : [https://codecov.io/github/ericpinet/ConnectLife](https://codecov.io/github/ericpinet/ConnectLife)
+
+## Protocol Buffer ##
+To change the CLApi protocol for client/server:
+ 
+ * Change the file `clapi/proto/clapi.proto`. (See the [https://developers.google.com/protocol-buffers/](https://developers.google.com/protocol-buffers/)
+ * Run the script `clapi/proto/runProtoc.sh`.
+ * Refresh package `com.clapi.protocol` in Eclipse.
+
+## Translation ##
+To manage translation:
+
+1. Run `coreserver/po/1-CreatePot.sh` to generate the `keys.pot` file. 
+2. Import `keys.pot` file in POEdit or in the web site : [POEditor](https://poeditor.com/join/project/GQRWqACDD2)
+3. Generate the `en_CA.po` and `en_CA.mo` for the English Canadian with POEdit or POEditor.
+4. Run `coreserver/po/2-CreateBundleMessage.sh` to generate the translated class in `coreserver/src/main/resources/i18n/`
+5. Run `mvn compile` to compile project and copy resources files.
